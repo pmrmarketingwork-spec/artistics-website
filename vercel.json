@@ -1,0 +1,9 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/insights/", "destination": "/blog/", "permanent": true },
+    { "source": "/insights/:slug", "destination": "/blog/:slug.html", "permanent": true },
+    { "source": "/insights/:slug/", "destination": "/blog/:slug.html", "permanent": true }
+  ]
+}
